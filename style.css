@@ -1,0 +1,82 @@
+body{
+font-family: Arial, Helvetica, sans-serif;
+background: linear-gradient(135deg,#3a7bd5,#00d2ff);
+min-height:100vh;
+text-align:center;
+color:white;
+}
+
+h1{
+margin-top:20px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:8px;
+background:#222;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin:20px;
+}
+
+button:hover{
+background:#000;
+}
+
+#weatherContainer{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+.card{
+background:white;
+color:#333;
+padding:20px;
+width:200px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.temp{
+font-size:28px;
+font-weight:bold;
+}
+
+.condition{
+font-size:18px;
+margin-top:10px;
+}
+
+.loader{
+border:6px solid #f3f3f3;
+border-top:6px solid #333;
+border-radius:50%;
+width:40px;
+height:40px;
+animation:spin 1s linear infinite;
+margin:20px auto;
+}
+
+.hidden{
+display:none;
+}
+
+.error{
+color:yellow;
+font-weight:bold;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg)}
+100%{transform:rotate(360deg)}
+}
